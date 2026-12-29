@@ -1,0 +1,136 @@
+/* ==========================================================================
+   CraveOps Editorial Design System — Design Tokens (Light & Dark Themes)
+   Palette: Warm Ivory (#F7F5EF), Deep Charcoal (#252821), Forest Green (#34483B),
+            Muted Sage (#A8B5A0), Soft Terracotta (#C87558), Pure White (#FFFFFF)
+   ========================================================================== */
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  /* Core Brand & Surfaces */
+  --bg-page: #F7F5EF;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EFECE3;
+  --bg-sage-tint: #EFF2EC;
+  --bg-terracotta-tint: #FBF1EC;
+  --bg-forest-tint: #E9EFEA;
+  --navbar-bg: rgba(247, 245, 239, 0.94);
+  --table-hover: #FAF9F5;
+  --skeleton-mid: #F4F2EB;
+  --footer-bg: #232821;
+  --footer-border: #343A31;
+
+  /* Text Tokens (WCAG AA >= 4.5:1 contrast) */
+  --text-primary: #252821;
+  --text-secondary: #53584D;
+  --text-muted: #666B5F;
+  --text-inverse: #F7F5EF;
+
+  /* Brand & Accent */
+  --brand-forest: #34483B;
+  --brand-forest-hover: #28382D;
+  --brand-forest-light: #4A6352;
+  --brand-sage: #A8B5A0;
+  --brand-sage-border: #8F9E86;
+  --brand-terracotta: #C87558;
+  --brand-terracotta-text: #9A4D33;
+  --brand-terracotta-hover: #B16145;
+
+  /* Borders & Lines */
+  --border-light: #E5E1D6;
+  --border-medium: #CBC5B6;
+  --border-focus: #34483B;
+
+  /* Semantic Status Colors */
+  --status-success-bg: #E7F0E9;
+  --status-success-text: #274D32;
+  --status-warning-bg: #F9EFE0;
+  --status-warning-text: #7A4B11;
+  --status-danger-bg: #F8EAE7;
+  --status-danger-text: #8A2C1D;
+  --status-info-bg: #EAF0F2;
+  --status-info-text: #2B4C58;
+
+  /* Typography */
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 999px;
+
+  /* Subtle Elevation */
+  --shadow-xs: 0 1px 2px rgba(37, 40, 33, 0.04);
+  --shadow-sm: 0 4px 12px rgba(37, 40, 33, 0.05);
+  --shadow-md: 0 10px 28px rgba(37, 40, 33, 0.08);
+  --shadow-lg: 0 18px 44px rgba(37, 40, 33, 0.12);
+
+  /* Layout */
+  --container-max: 1240px;
+  --navbar-height: 76px;
+  --sidebar-width: 260px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease-out);
+  --transition-base: 240ms var(--ease-out);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Warm Editorial Dark Surfaces */
+  --bg-page: #141713;
+  --bg-surface: #1D211B;
+  --bg-subtle: #262B23;
+  --bg-sage-tint: #1B2119;
+  --bg-terracotta-tint: #2F221C;
+  --bg-forest-tint: #212D24;
+  --navbar-bg: rgba(20, 23, 19, 0.92);
+  --table-hover: #242921;
+  --skeleton-mid: #2E342A;
+  --footer-bg: #10120F;
+  --footer-border: #282D25;
+
+  /* Text Tokens */
+  --text-primary: #F0EDE5;
+  --text-secondary: #C5C8BE;
+  --text-muted: #9BA193;
+  --text-inverse: #141713;
+
+  /* Brand & Accent */
+  --brand-forest: #4A6A54;
+  --brand-forest-hover: #587D64;
+  --brand-forest-light: #6C9378;
+  --brand-sage: #A8B5A0;
+  --brand-sage-border: #6D7B65;
+  --brand-terracotta: #D68567;
+  --brand-terracotta-text: #E5A187;
+  --brand-terracotta-hover: #C87558;
+
+  /* Borders & Lines */
+  --border-light: #2E332A;
+  --border-medium: #3F463A;
+  --border-focus: #A8B5A0;
+
+  /* Semantic Status Colors (dark-adapted, calm & legible) */
+  --status-success-bg: #1E3324;
+  --status-success-text: #A9D8B5;
+  --status-warning-bg: #362A17;
+  --status-warning-text: #F0C98D;
+  --status-danger-bg: #3A1F1B;
+  --status-danger-text: #F0A99D;
+  --status-info-bg: #1D2D33;
+  --status-info-text: #A3D1E0;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.55);
+}

@@ -1,0 +1,31 @@
+# Dependencies & builds
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.env.local
+backend/target/
+backend/bin/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Uploaded local media (keep directory)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Secrets & local overrides
+application-local.properties
+*.pem
+*.key
+.env.*.local
+
+# IDE & OS
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+*.iml
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.log
